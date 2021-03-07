@@ -9,4 +9,4 @@
 
 
 # Misc.
-* Deep Reinforcement Learning Doesn't Work Yet, Alex Irpan, [[link](Deep Reinforcement Learning Doesn't Work Yet)]
+* Deep Reinforcement Learning Doesn't Work Yet, Alex Irpan [[link](https://www.alexirpan.com/2018/02/14/rl-hard.html)]
